@@ -5,7 +5,7 @@ const FORM_ENDPOINT = "https://formspree.io/f/xbgrdzgj";
 // { date: "Sep 12, 2026", time: "8:00pm", venue: "Kuumbwa Jazz Center", address: "320 Cedar St, Santa Cruz, CA", note: "Tickets at the door.", phone: "(831) 555-0100" }
 const GIGS = [
   {
-    date: "Thursday, Sept. 3, 2026",
+    date: "Thursday, January 28, 2027",
     time: "5:30–7:30pm",
     venue: "The Crepe Place",
     address: "1134 Soquel Ave., Santa Cruz, CA",
